@@ -1,1 +1,141 @@
 .header{
+ display: flex;
+  justify-content: space-between; 
+  border: 1px solid bisque; 
+  background-color:lavenderblush; 
+  border-radius: 5px;
+  margin: 5px;
+}
+.nav-items > ul{
+    display: flex;
+    align-items:flex-end;
+    list-style-type: none;
+    font-family: 'Courier New', Courier, monospace;
+    font-size:larger;
+    margin-top: 30px;
+}
+.cat{
+    width: 700px;
+    margin: 0 auto;
+    background-color:aliceblue;
+    margin-bottom: 5px;
+    box-shadow: 5px 5px 10px rgba(128, 128, 128, 0.922);
+    cursor: pointer;
+    padding: 4px;
+}
+.item{
+     border-bottom: 1px solid lightgray;
+}
+.grid{
+      display: grid;
+  grid-template-columns: 10fr 2fr;
+}
+.category{
+  display: flex;
+  justify-content: space-between;
+ 
+}
+.itemCard{
+    font-size:small;
+    font-family: 'Courier New', Courier, monospace;
+    
+}
+.img{
+    width: 120px;
+    padding: 4px;
+    margin: 4px;
+}
+.nav-items > ul > li {
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+    a {
+  text-decoration: none;
+}
+}
+.filter-search{
+    display: flex;
+    justify-content:space-between;
+    padding: 5px;
+    margin: 5px;
+}
+.search-bar{
+    margin: 5px;
+    width: 400px;
+    font-size: medium;
+}
+.btn{
+    font-family:'Courier New', Courier, monospace;
+    font-size: medium;
+    cursor: pointer;
+}
+.login{
+     font-family:'Courier New', Courier, monospace;
+    font-size: medium;
+    padding: 5px;
+    border: 1px solid burlywood;
+    border-radius: 6px;
+    background-color: blanchedalmond;
+    cursor: pointer;
+}
+.filter-btn{
+    font-family:'Courier New', Courier, monospace;
+    font-size: medium;
+    padding: 5px;
+    cursor: pointer;
+}
+.logo{
+    width: 120px;
+    height: auto;
+    padding: 5px;
+    border: 1px solid burlywood;
+    border-radius: 5px;
+}
+
+.restaurant-list{
+    display: flex;
+    flex-wrap: wrap;
+     a {
+    text-decoration: none;
+    }
+}
+
+.card{
+    padding: 5px;
+    margin: 5px;
+    width: 200px;
+    height: auto;
+    background-color:aliceblue;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+.name{
+    padding: 5px;
+    margin: 5px;
+    text-align: center;
+}
+.cost{
+    text-align: center;
+    margin: 5px;
+    font-size: medium;
+    text-decoration: none;
+}
+.avatar{
+    padding: 5px;
+    width: 180px;
+    height: auto;
+    background-color: cornsilk;
+    border: 1 solid black;
+    border-radius: 5px;
+}
+
+.card-logo{
+    width: 200px;
+    height: 180px;
+    border-radius: 5px;
+}
