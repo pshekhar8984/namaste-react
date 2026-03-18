@@ -8,15 +8,20 @@ import Contact from "./components/Contact"
 import Error from "./components/Error"
 import Cart from "./components/Cart"
 import RestaurantMenu from "./components/RestaurantMenu"
+import { Provider } from "react-redux"
+import appStore from "./utils/appStore"
  
 
 const Grocery = lazy(() => import("./components/Grocery"))
 
 const AppComponent = () => {
-    return (<div>
+    return (
+    <Provider store={appStore}>
+    <div>
        <Header/>
        <Outlet/> 
-    </div>)
+    </div>
+    </Provider>)
 }
 
 const appRouter = createBrowserRouter([

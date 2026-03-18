@@ -139,3 +139,24 @@
     height: 180px;
     border-radius: 5px;
 }
+.add-btn{
+    font-family:'Courier New', Courier, monospace;
+    font-size: medium;
+    cursor: pointer;
+    position: absolute;
+}
+.cart-item{
+    width: 600px;
+    margin: 0 auto;
+    background-color:aliceblue;
+    cursor: pointer;
+    padding: 4px;
+}
+.btn-cart{
+     font-family:'Courier New', Courier, monospace;
+    font-size: medium;
+    cursor: pointer;
+    float: right;
+    padding: 4px;
+    margin-right: 200px;
+}

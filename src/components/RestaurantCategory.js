@@ -1,12 +1,9 @@
 import React from "react";
 import ItemList from "./ItemList";
-import { CDN_URL } from "../utils/constant";
-import { useState } from "react";
 
-const RestaurantCategory = ({data}) =>{
-        const [showIndex,setShowIndex] = useState(false)
+const RestaurantCategory = ({data,showItems, setShowIndex}) =>{
     const handleChange = () => {
-        setShowIndex(!showIndex)
+        setShowIndex()
     }
     return (
    <div>
@@ -15,7 +12,7 @@ const RestaurantCategory = ({data}) =>{
             <span>{data.title} ({data.itemCards.length})</span>
             <span className="category1">⬇️</span> 
             </div>
-            { showIndex && <ItemList key={data.categoryId} items={data.itemCards} />}
+            { showItems && <ItemList key={data.categoryId} items={data.itemCards}/>}
     </div>
    </div>
     )
